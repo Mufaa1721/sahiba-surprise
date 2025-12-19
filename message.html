@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Sahiba… 💖</h1>
+
+  <button id="playBtn">▶ Play Song</button>
+
+  <audio id="song">
+    <source src="sahiba.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Bear GIF visible while song plays -->
+  <div id="bear">
+    <p>I love you 🥺❤️</p>
+    <img id="myGif" src="Hugging.gif" alt="Cute Bear">
+  </div>
+</div>
+
+<script>
+const song = document.getElementById("song");
+const playBtn = document.getElementById("playBtn");
+const bear = document.getElementById("bear");
+const gif = document.getElementById("myGif");
+
+playBtn.addEventListener("click", () => {
+  song.play();
+  playBtn.style.display = "none";
+
+  // Show GIF from start of song
+  bear.classList.add("show");
+  gif.classList.add("show");
+});
+
+// Optional: hide GIF after song ends
+// song.addEventListener("ended", () => {
+//   bear.classList.remove("show");
+//   gif.classList.remove("show");
+// });
+</script>
+
+</body>
+</html>

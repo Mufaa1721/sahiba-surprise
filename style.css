@@ -1,0 +1,68 @@
+/* BODY & CONTAINER */
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle, #2b002b, #000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Comic Sans MS', cursive;
+  color: white;
+}
+
+.container {
+  text-align: center;
+}
+
+/* BUTTONS */
+button {
+  background: hotpink;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 30px;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+/* HIGHLIGHT */
+h1 span {
+  color: hotpink;
+}
+
+/* HEART ANIMATION (if needed for landing page) */
+.heart {
+  font-size: 60px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+  100% { transform: scale(1); }
+}
+
+/* BEAR GIF STYLING */
+#bear, #myGif {
+  transform: scale(0.95);  /* slightly smaller */
+  transition: transform 1.5s ease-in-out;
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* Add subtle pulsing animation while song plays */
+#bear.show, #myGif.show {
+  animation: pulseGif 2s infinite alternate;
+}
+
+@keyframes pulseGif {
+  0% { transform: scale(0.95); }
+  100% { transform: scale(1.05); }
+}
+
+#myGif {
+  width: 250px; /* adjust GIF size */
+  display: block;
+  margin: 0 auto;
+}
